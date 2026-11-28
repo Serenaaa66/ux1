@@ -6,10 +6,10 @@ export const uropProject={
   "heroAlt": "Laboratory headform, laptop and instrumented smartphones prepared for crash-sensing tests",
   "heroFit": "cover",
   "heroPosition": "50% 50%",
-  "overview": "Crash-sensing software tested at JLR and 300 MADYMO impact simulations",
-  "description": "Android sensor software taken into a Jaguar Land Rover crash test, alongside scripting and analysis of 300 MADYMO simulations.",
+  "overview": "Crash-sensing software tested at JLR and 300+ MADYMO impact simulations",
+  "description": "Android sensor software tested in a Jaguar Land Rover crash test, alongside Python analysis of 300+ MADYMO simulations.",
   "headline": "From code to real crash tests.",
-  "lede": "At Imperial, under Dr Claire Baker’s supervision, I developed an Android crash recorder and took it from laboratory testing into a real Jaguar Land Rover crash test. Alongside the software, I wrote scripts and analysed 300 MADYMO simulations across different human body models.",
+  "lede": "Under Dr Claire Baker’s supervision at Imperial, I analysed 300+ MADYMO simulations and worked with JLR and DTS to evaluate crash-sensing performance, from lab trials to a full-scale crash test and hardware troubleshooting.",
   "collection": "Undergraduate research",
   "track": null,
   "caseStudy": {
@@ -110,23 +110,13 @@ export const uropProject={
       },
       {
         "label": "MADYMO / Simulation & analysis",
-        "title": "300 simulations. A critical eye on the model.",
-        "intro": "I analysed 300 MADYMO simulations across different human body models, using scripts to process unfamiliar datasets and investigate pedestrian-impact responses. Literature on lower-limb behaviour helped me frame what to examine in the outputs.",
-        "notes": [
-          [
-            "Beyond the black box",
-            "When a response behaved unexpectedly, I investigated the model behind it instead of accepting the output at face value."
-          ],
-          [
-            "What I brought to the work",
-            "Scripting, simulation-output analysis and engineering judgement: questioning what a model can—and cannot—tell us."
-          ]
-        ]
+        "title": "A critical eye on the model.",
+        "intro": "I developed Python workflows to process and critically evaluate 300+ MADYMO simulations across different human body models. When a pedestrian-impact response looked unexpected, I investigated the model that produced it. The workflows made it easier to trace each response back to its simulation and interpret differences between models."
       },
       {
         "label": "DTS / Hardware troubleshooting",
         "title": "Follow the problem across the system.",
-        "intro": "I investigated a DTS/SLICE hardware fault and worked with the DTS team to narrow down the cause, combining hands-on troubleshooting with clear technical communication.",
+        "intro": "I investigated a DTS/SLICE hardware fault and worked with the DTS team to narrow down the cause, combining hands-on troubleshooting with clear technical communication. I translated the trial results into actionable design recommendations for the project stakeholders.",
         "acknowledgements": [
           {"name":"Dr Claire Baker","href":"https://www.linkedin.com/in/claire-baker-phd-60836a135/","contribution":"For supervision."},
           {"name":"Professor Mazdak Ghajari","href":"https://www.linkedin.com/in/mazdak-ghajari-303454b/","contribution":"For welcoming me into the research community."},
@@ -137,6 +127,10 @@ export const uropProject={
     "links": []
   },
   "credits": [
+    [
+      "SKILLS",
+      "Data Analysis · Python Automation · Cross-Functional Problem Solving"
+    ],
     [
       "HOSTED BY",
       "Dyson School of Design Engineering"

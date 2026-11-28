@@ -16,7 +16,7 @@ const collection = [
     id: 'between-spaces',
     name: 'UROP-Undergraduate Research Oppotunity Programme',
     year: '2026',
-    category: 'Software Engineering / Biomechanical Simulation',
+    category: 'Data Analysis / Biomechanical Simulation',
     role: 'Undergraduate Researcher',
     art: 0,
     cover: './assets/projects/urop/urop-cover.jpg',
