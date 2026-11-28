@@ -72,7 +72,7 @@ export const tallyStudy={
     {
       label:'Product requirements & user flows',title:'Specify what the trader needs at each step.',
       intro:[
-        'The order flow starts by finding the right product by touch, then confirming the quantity entered. A successful payment needs a separate signal that both the customer and trader can recognise.',
+        'I defined the functional requirements around two steps in the transaction. For order entry, I specified raised keys that snap into a pogo-pin grid so traders can locate them by touch, with an audible click and an LED quantity indicator. For payment completion, I specified a separate audible and visible signal that both people can recognise.',
         'We considered free placement and chose a fixed pogo-pin grid with movable keys. Defined positions give each key a reliable connection and make the layout easier to learn. Traders can still regroup keys as the menu changes.'
       ],
       notes:[
@@ -108,7 +108,7 @@ export const tallyStudy={
     {
       label:'Cross-functional delivery',title:'Integrate the keys, base and bell.',
       intro:[
-        'The team developed the mechanical and electronic parts around a shared flow from order entry to payment confirmation. Magnets align the movable keys, and pogo pins carry power and data to the base.',
+        'I collaborated with teammates working on electronics and mechanical design to integrate Bluetooth Low Energy (BLE) and the ESP32 into the prototype. We aligned the user flow with the hardware from order entry through payment confirmation. Magnets locate the movable keys, and pogo pins carry power and data to the base.',
         'CAD and successive base prototypes helped the team work through the fit and connection between the key modules and base. The bell and flag gave the payment-confirmation unit its own distinct signal.'
       ],
       figureGroups:[
@@ -132,12 +132,12 @@ export const tallyStudy={
     {
       label:'Validation & iteration',title:'Test the complete transaction during busy service.',
       figures:[{type:'video',src:media+'tally-film.mp4',poster:media+'tally-film-poster.jpg',width:1280,height:720,autoplayOnView:true,caption:'Tally · Plays muted; turn on sound to hear the film.'}],
-      intro:'The existing transaction took 15–20 seconds. We set a target of 8–10 seconds for the complete transaction.',
+      intro:'We started with a low-fidelity trial at Laurence’s stall to test whether physical targets would make order entry easier.',
       notes:[
-        ['Hypothesis','Larger physical targets will reduce hesitation during order entry.'],
-        ['Method','We used sticky notes as stand-ins for physical keys in an early trial at Laurence’s stall.'],
-        ['Early result','The sticky-note trial reported a 75% improvement. The full system still needs timing data from live service.'],
-        ['Next iteration','Pilot the working system with more traders during busy service. Track transaction time and confirmation errors, then measure adoption and repeat use over several market days.']
+        ['Hypothesis','Physical targets will reduce hesitation during a transaction by making the right input easier to find.'],
+        ['Methodology','We used sticky notes as stand-ins for larger physical keys and tried them in the existing order-entry workflow at the stall.'],
+        ['Results & insights','The early sticky-note trial reported a 75% improvement. The existing transaction took 15–20 seconds, and we set an 8–10-second target for the complete system.'],
+        ['Next steps','Pilot the complete working system with more traders during busy service. Track transaction time and confirmation errors, then measure adoption and trader retention across multiple market days.']
       ]
     }
   ],
