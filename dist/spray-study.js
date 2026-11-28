@@ -17,11 +17,10 @@ export const sprayProject={
   overview:'A walk-up fountain memory game designed around waiting commuters',
   description:'User research and iterative prototypes turn water, light and sound into a short, shared moment of play.',
   headline:'Gamifying the Commuter Experience',
-  lede:'A data-driven interactive experience to reduce commuter stress.',
+  lede:'A data-driven interactive experience designed to ease commuter stress and encourage participation while passengers wait for their trains.',
   collection:'Human-Centred Design',
   credits:[
-    ['RESEARCH','Surveys · Journey Mapping · User Testing'],
-    ['PROTOTYPING','Fusion 360 · 3D Printing · Raspberry Pi · Arduino']
+    ['SKILLS','Market Validation · A/B Testing · Agile Iteration · User Research · Gamification · Prototyping']
   ],
   caseStudy:{
     chapters:[{
@@ -104,29 +103,30 @@ export const sprayProject={
 },{
       label:'The Insight',title:'Turn waiting into play.',
       notes:[
-        ['The Problem','46% rise in psychological distress among UK adults. Daily train commuters experience peak anxiety during waiting times.'],
-        ['The Objective','Using Gamification to transform frustrating waiting time into a relaxing, playful experience.']
+        ['The Problem','A 2023 study found that severe psychological distress among adults in England rose by 46% between April 2020 and December 2022 (Jackson et al.). Our commuter journey map identified time spent waiting for a train as a point of frustration.'],
+        ['The Objective','Use a short, low-effort game to make waiting more relaxing and give commuters a reason to take part.']
       ]
     },{
-      label:'Market Validation',title:'Selected by the people who would play.',
+      label:'Idea Validation & User Research',title:'Use public votes to choose what to prototype.',
       notes:[
-        ['Concept Voting','Generated 15 initial concepts. We engaged 50+ users in a public vote to select the best idea, ensuring the final design was truly user-centric.'],
-        ['Target Audience','Working professionals and students during peak hours.']
+        ['Concept Voting','We collected votes from 50 people to narrow 15 initial concepts to one. We prioritised the top-voted idea for prototyping and used commuter feedback to refine it.'],
+        ['Target Audience','Working professionals and students waiting for trains during peak hours.']
       ]
     },{
       label:'Agile Iteration & A/B Testing',title:'Low-effort but rewarding.',
-      intro:'Built a low-fidelity interactive prototype and tested it with 10 users (Group A vs. Group B) to measure engagement and relaxation levels.',
+      intro:'We compared low-fidelity gameplay variants with 10 users across Groups A and B. We used player feedback to assess engagement and cognitive load, including how easy the sequence was to follow and remember.',
       notes:[
         ['Feedback','“The sequence was too long, it felt like luck.”'],
         ['Iteration','Added visual clues and shortened the sequence, making the experience “low-effort but rewarding.”'],
         ['Feedback','“Hard to remember when lights are too similar.”'],
-        ['Iteration','Created unique icons and colors for each fountain to enhance visual communication and cognitive ease.']
+        ['Iteration','Gave each fountain its own icon and colour so players could tell them apart and remember the sequence.']
       ]
     },{
       label:'The Outcome',title:'A positive moment between trains.',
+      intro:'In a follow-up prototype test, all eight participants understood the rules without an explanation after we refined the game prompts.',
       notes:[
         ['Result','Successfully transformed a negative daily touchpoint into a positive, engaging game.'],
-        ['Marketing Relevance','This project showcases my ability in Experiential Marketing, Consumer Research, and Agile Product Development. It demonstrates how a brand can use interactive physical spaces to drive positive sentiment and community engagement.']
+        ['Product Relevance','This project shows how I use behavioural insights and journey mapping to define product features, then use A/B testing and feedback to refine them. Our team prototyped within hardware constraints by using LEDs to simulate the fountain sequence and test the gameplay early.']
       ]
     },{
       label:'Project report',title:'Explore the full project.',
