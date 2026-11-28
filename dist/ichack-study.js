@@ -25,7 +25,7 @@ export const ichackMetadata = {
   discSubtitle: 'IC HACK 26 · BRAND IDENTITY',
   year: '2026',
   category: 'Branding / Merchandise Design',
-  role: 'Graphic Design / Brand Kit Selection',
+  role: 'Brand Systems Lead / Visual Designer',
   cover: `${media}cover-1600.avif`,
   coverCrop: {zoom: 1, positionX: .85, positionY: .5},
   overview: 'A fantasy-themed identity for a 48-hour student hackathon',
@@ -33,12 +33,11 @@ export const ichackMetadata = {
   headline: 'A world built for 48 hours.',
   lede: 'An identity system for IC Hack 26, extending a fantasy theme across the live event, its spaces and the clothing worn by its community.',
   collection: 'Event Identity',
-  credits: [['', 'Event Marketing, Brand Identity, Content Creation']],
+  credits: [['SKILLS', 'Visual Identity · Brand Systems · Cross-Functional Delivery']],
   detailFields: [
     ['YEAR', '2026'],
-    ['ROLE', 'Brand Strategy / Visual Communication'],
-    ['AUDIENCE', '800+ Hackers & 23 Corporates'],
-    ['IMPACT', 'Brand Activation at Scale']
+    ['ROLE', 'Brand Systems Lead / Visual Designer'],
+    ['IMPACT', '800+ Hackers & 23 Corporates']
   ]
 };
 
@@ -47,7 +46,7 @@ export const ichackStudy = {
     {
       label: 'Challenge',
       title: 'One identity for a live weekend',
-      intro: 'The system was designed for more than 900 attendees over a 48-hour event. Fantasy and fairytale became the shared theme, connecting digital communications with physical spaces and merchandise.',
+      intro: 'The system was designed for more than 900 attendees over a 48-hour event. Fantasy and fairytale became the shared theme. We built the identity to scale across touchpoints, connecting digital communications with event spaces and merchandise.',
       figures: [
         inkFigure('problem-dark.svg', 1067, 406, 'The event identity brief', true)
       ]
@@ -65,7 +64,7 @@ export const ichackStudy = {
     {
       label: 'Applied identity',
       title: 'Biomes, roles and wearable graphics',
-      intro: 'The existing logo was adapted with forest, mountain and underwater imagery. Two base shirt colours and larger graphics distinguish participants from event staff. Lanyards repeat each role’s colour and landscape, with an arched label linking them to the shirts.',
+      intro: 'The existing logo was adapted with forest, mountain and underwater imagery. I designed distinct visual treatments for participants and event staff so their roles were easy to tell apart on site. Shirt colours and graphics set the hierarchy, and the lanyards repeated each role’s colour and landscape.',
       figures: [
         {...transparentFigure('logo-1600.avif', 1600, 517, 'Logo variants and fantasy environments', true), themeInkWidth: 33.4},
         transparentFigure('tshirtgraphics-transparent.webp', 1600, 1063, 'Front and back T-shirt graphics by event role', true),
@@ -78,7 +77,7 @@ export const ichackStudy = {
     {
       label: 'Live event',
       title: 'The identity in use',
-      intro: 'The rollout carried the visual system into clothing, event spaces and smaller touchpoints. The photographs document the branding in use throughout the weekend.',
+      intro: 'I coordinated the visual rollout across the 48-hour live event, adapting to on-site logistics while keeping the identity consistent across event spaces, clothing and merchandise.',
       figures: [
         figure('group-photo-1600.avif', 1600, 1067, 'The IC Hack 26 community', true),
         figure('in-environment-1600.avif', 1600, 1067, 'Event identity in the live environment'),
