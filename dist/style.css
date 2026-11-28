@@ -132,6 +132,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#ead4aa}
 .info-cover:after{content:'+';position:absolute;left:10px;right:10px;top:70%;text-align:left;font:24px Arial;pointer-events:none}
 @media(max-width:700px){.info-cover{padding-top:clamp(135px,25svh,240px)}.info-cover h1{font-size:clamp(38px,10vw,59px)}.melt-note{padding:7px 0}.detail-fields>div{padding:5px 0}.detail-fields dd{font-size:14.77px;max-width:74%;overflow-wrap:anywhere}.detail-fields dt{font-size:8.2px}.read-story{font-size:17px}}
 .detail-title-mask{overflow:hidden;flex:none;width:100%;padding-top:6px}
+.detail-pitch{flex:none;max-width:52ch;margin:4px auto 10px;padding-inline:12px;color:var(--ink);font-size:1rem;line-height:1.35}
 /* Multi-line credits need normal flow on short phone/landscape views. */
 @media(max-height:650px){
   #detail:is([data-project-id="between-spaces"],[data-project-id="soft-signals"]) .info-cover{padding-top:clamp(90px,18svh,135px)}

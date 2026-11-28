@@ -116,6 +116,9 @@ function showNextProject(next){
 function fillDetail(id){
   stopCaseStudy();
   const p=byId.get(id);detail.dataset.projectId=id;$('detail-title').textContent=p.discTitle||p.name;
+  const pitch=$('detail-pitch');
+  pitch.textContent=p.pitch||'';
+  pitch.hidden=!p.pitch;
   $('detail-credit').replaceChildren();
   for(const [label,value,href] of (p.credits||[['BY','SIYI YU']]).filter(([label])=>label.toUpperCase()!=='ROLE')){
     const item=document.createElement('span'),key=document.createElement('small'),text=document.createElement(href?'a':'span');

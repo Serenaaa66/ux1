@@ -14,23 +14,24 @@ export const tallyHero={
 };
 export const tallyMetadata={
   name:'Tally',discTitle:'Tally',discSubtitle:'TACTILE PAYMENTS · COUNT ON IT',year:'2026',
-  category:'Industrial Design / User-Centred Design',role:'CIO / Information',
+  category:'Product Management / Human-Centred Design',role:'CIO / Information',
   cover:media+'cover.webp',coverCrop:{zoom:1,positionX:.38,positionY:.5},
   overview:'A tactile, modular point-of-sale system shaped around market traders',
+  pitch:'Redesigning micro-transactions by shifting from speed-focused screens to tactile controls that build confidence.',
   description:'Physical keys and clear payment feedback bring confidence to a busy market counter.',
   headline:'Confidence in every transaction.',
-  lede:'A modular point-of-sale system for outdoor food markets. Eleven interviews across three markets and co-design with bakery trader Laurence shaped physical keys, a flexible layout and unmistakable payment feedback.',
-  collection:'Industrial Design',
-  credits:[['SKILLS','UX Research · Interaction Design · Storytelling']]
+  lede:'Tally is a modular point-of-sale system for outdoor food markets. We used field research and co-design to focus the product on two moments where confidence matters most: entering an order and confirming payment.',
+  collection:'Product Management',
+  credits:[['SKILLS','Product Strategy · User Research · Cross-Functional Delivery']]
 };
 
 export const tallyStudy={
   chapters:[
     {
-      label:'UX research',title:'Start behind the counter.',
+      label:'Discovery & problem definition',title:'What slows down a sale?',
       intro:[
-        'Eleven interviews across three food markets revealed divided attention, glare and uncertainty around payments. Concrete questions about the work helped uncover needs that a general question about problems could miss.',
-        'For a bakery stall, making the product happens before service. At the counter, the challenge is helping customers decide while packing food and taking payment. The transaction map connects browsing, packing and payment as one experience.'
+        'We conducted 11 qualitative interviews and field observations across three food markets. At the bakery stall, weak physical feedback made the trader pause to check which input had registered and whether payment had gone through.',
+        'We mapped the journey from browsing and ordering to packing, payment and handover. Customer indecision, occupied hands and poor screen visibility created different kinds of friction. Order entry and payment confirmation gave us two points to improve.'
       ],
       notes:[
         ['Hold the food','Tongs occupy one hand.',{src:media+'hand-tongs.svg',width:66,height:82}],
@@ -42,22 +43,22 @@ export const tallyStudy={
           figure('field-interview.webp',1224,941,'Field research · Listening to food-market traders'),
           figure('pos-friction.webp',306,366,'Existing POS · Small touchscreen targets at the stall')
         ]},
-        {label:'Map the friction',figures:[
+        {label:'User journey mapping & root cause analysis',figures:[
           diagram('transaction-flow',1155,230,'From approach to handover · Transaction stages and their bottlenecks'),
           diagram('customer-indecision',221,66,'Customer journey · A queue can turn hesitation into an abandoned purchase',{maxWidth:440})
         ]}
       ]
     },
     {
-      label:'Co-design',title:'From faster taps to greater confidence.',
+      label:'Product strategy',title:'Prioritise order entry and payment confirmation.',
       transitionQuote:'We stopped designing for speed and started designing for confidence.',
       testimony:{title:'The failure shows up at 2 ends',items:[
         {label:'Input – what the vendor does to enter a sale.',quote:'“It (traditional cash register) makes a single noise every time you press a button. If I’ve slightly pressed between the two, I’ll never be able to tell. The only way I can check is physically; I have to be paying attention to it.',emphasis:'Nothing’s telling me what’s happening.',author:'Laurence'},
         {label:'Output – Knowing the transaction completed.',quote:'“When the payment goes through, it makes no noise. I don’t know it’s done. The customer doesn’t know it’s done.',emphasis:'There’s a hesitation at the end.',ending:'I lose transactions sometimes.',author:'Laurence'}
       ]},
       intro:[
-        'Co-design with Laurence at the Southbank Centre food market brought the brief into focus. A quick interaction is not enough if the trader still has to stop and check what happened.',
-        'The journey map highlights two moments of doubt: entering the order and waiting for payment. Clear feedback at both ends became the design priority.'
+        'During co-design with Laurence at the Southbank Centre food market, we traced the delays to screen checks, mis-taps and uncertain payment status.',
+        'We prioritised two outcomes for the first prototype. The trader should be able to confirm an input by feel, and both people should know when payment is complete.'
       ],
       notes:[
         ['Input','A firm, tangible response confirms each press.'],
@@ -69,15 +70,15 @@ export const tallyStudy={
       ]
     },
     {
-      label:'Interaction design',title:'Let the hand find its way.',
+      label:'Product requirements & user flows',title:'Specify what the trader needs at each step.',
       intro:[
-        'The controls follow the trader’s mental model. Product categories organise the layout, while movable keys let the grid change with the menu.',
-        'Prototypes explored how a press should feel, how quantities should be visible and how different controls could be recognised by touch. These decisions connect the physical form to the way the stall is used.'
+        'The order flow starts by finding the right product by touch, then confirming the quantity entered. A successful payment needs a separate signal that both the customer and trader can recognise.',
+        'We considered free placement and chose a fixed pogo-pin grid with movable keys. Defined positions give each key a reliable connection and make the layout easier to learn. Traders can still regroup keys as the menu changes.'
       ],
       notes:[
-        ['Layout','A fixed pogo-pin grid balances modularity with reliable alignment.'],
-        ['Feedback','A firm, audible click and LED quantity feedback make inputs legible.'],
-        ['Physical detail','A split cap, tapered gap, texture and colour distinguish controls without close visual attention.']
+        ['Find the right key','Raised, differentiated keys and magnetic alignment let the trader locate controls by touch.'],
+        ['Confirm order entry','A firm, audible click confirms a press. LEDs show the quantity entered.'],
+        ['Confirm payment','A bell and rising flag make a successful payment audible and visible to both people.']
       ],
       figureGroups:[
         {label:'Shape the layout',figures:[
@@ -96,8 +97,8 @@ export const tallyStudy={
       ]
     },
     {
-      label:'Product identity',title:'Count on it.',
-      intro:'The tally mark connects a physical record of a sale with a playful identity. Keys, Bell and the quick-start guide form a coherent product family, carrying that language from packaging to the market counter.',
+      label:'Onboarding & adoption',title:'Make the system easy to learn.',
+      intro:'We used distinct names for Tally Keys and Tally Bell so the parts are easy to identify. The packaging and quick-start guide introduce the kit before it reaches the counter.',
       figures:[
         figure('tally-mark.png',1120,500,'Tally · The original mark and product promise',{wide:true,maxWidth:620,borderless:true,brandMark:true}),
         figure('packaging.webp',4320,3339,'Packaging · Tally Keys, Tally Bell and quick-start guide',{wide:true}),
@@ -105,8 +106,11 @@ export const tallyStudy={
       ]
     },
     {
-      label:'How it works',title:'Keys, base and bell.',
-      intro:'Magnets locate the movable keys; pogo pins connect them to the base. The keypad handles input, while a bell and rising flag make payment completion visible and audible. CAD and exploded assemblies bring the three parts into one coherent product.',
+      label:'Cross-functional delivery',title:'Integrate the keys, base and bell.',
+      intro:[
+        'The team developed the mechanical and electronic parts around a shared flow from order entry to payment confirmation. Magnets align the movable keys, and pogo pins carry power and data to the base.',
+        'CAD and successive base prototypes helped the team work through the fit and connection between the key modules and base. The bell and flag gave the payment-confirmation unit its own distinct signal.'
+      ],
       figureGroups:[
         {label:'Resolve the assembly',figures:[
           figure('exploded-transparent.png',2384,1376,'Exploded assembly · Key module, modular base and payment-confirmation unit',{wide:true,maxWidth:1120,borderless:true})
@@ -118,17 +122,23 @@ export const tallyStudy={
       ]
     },
     {
-      label:'Renders',title:'A place on the counter.',
-      intro:'Product visualisation brings proportions, colour and assembly details together. The final scenes place the complete system back in the market context that shaped it.',
+      label:'Prototype in context',title:'Fit the system into a busy stall.',
+      intro:'The final visualisations show where traders can place the keypad and payment bell while keeping their products visible and their packing area clear.',
       figures:[
         figure('final-renders.webp',4311,2184,'Product visualisation · The complete Tally system at the counter',{wide:true,maxWidth:1120}),
         figure('in-use.webp',1666,1736,'In context · Tally’s keypad on Laurence’s bakery counter',{wide:true,maxWidth:620})
       ]
     },
     {
-      label:'Final film & reflection',title:'Keep testing the complete experience.',
+      label:'Validation & iteration',title:'Test the complete transaction during busy service.',
       figures:[{type:'video',src:media+'tally-film.mp4',poster:media+'tally-film-poster.jpg',width:1280,height:720,autoplayOnView:true,caption:'Tally · Plays muted; turn on sound to hear the film.'}],
-      intro:'An early sticky-note trial reported a 75% improvement with physical targets. It was an encouraging direction, rather than a final-system result. The next step is a broader trial of the complete working system during busy service.'
+      intro:'The existing transaction took 15–20 seconds. We set a target of 8–10 seconds for the complete transaction.',
+      notes:[
+        ['Hypothesis','Larger physical targets will reduce hesitation during order entry.'],
+        ['Method','We used sticky notes as stand-ins for physical keys in an early trial at Laurence’s stall.'],
+        ['Early result','The sticky-note trial reported a 75% improvement. The full system still needs timing data from live service.'],
+        ['Next iteration','Pilot the working system with more traders during busy service. Track transaction time and confirmation errors, then measure adoption and repeat use over several market days.']
+      ]
     }
   ],
   resourcesLabel:'Project film',
