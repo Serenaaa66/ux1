@@ -122,12 +122,23 @@ export const sprayProject={
         ['Iteration','Gave each fountain its own icon and colour so players could tell them apart and remember the sequence.']
       ]
     },{
-      label:'The Outcome',title:'A positive moment between trains.',
-      intro:'In a follow-up prototype test, all eight participants understood the rules without an explanation after we refined the game prompts.',
+      label:'The Outcome',title:'From tested gameplay to a working prototype.',
+      intro:[
+        'We built a working 1:20 high-fidelity prototype that combined music, interactive lighting and fountain mist in one playable memory game.',
+        'During an earlier follow-up test, all eight participants understood the rules without an explanation after we refined the game prompts.'
+      ],
       notes:[
         ['Result','Successfully transformed a negative daily touchpoint into a positive, engaging game.'],
-        ['Product Relevance','This project shows how I use behavioural insights and journey mapping to define product features, then use A/B testing and feedback to refine them. Our team prototyped within hardware constraints by using LEDs to simulate the fountain sequence and test the gameplay early.']
-      ]
+        ['Product Relevance','This project shows how I use behavioural insights and journey mapping to define product features, then use A/B testing and feedback to refine them. We tested the sequence with LEDs early, then integrated light, music and mist into the physical build.']
+      ],
+      figureGroups:[{
+        label:'High-fidelity prototype',
+        figures:[
+          {src:media+'prototype/high-fidelity-1.webp',width:1800,height:1200,caption:'The assembled 1:20 fountain game prototype'},
+          {src:media+'prototype/high-fidelity-2.webp',width:1800,height:1200,caption:'Overhead view of the player buttons and fountain modules'},
+          {src:media+'prototype/high-fidelity-3.webp',width:1800,height:1200,caption:'Close-up of an illuminated button and the central figures'}
+        ]
+      }]
     },{
       label:'Project report',title:'Explore the full project.',
       notes:[['Team','Stanley Liu · Siyi Yu · Unico Yin · Zipei Weng · Zhuangyi Huang']],
